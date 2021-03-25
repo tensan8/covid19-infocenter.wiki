@@ -18,7 +18,7 @@ ________________________________________________________________________________
 ### Short Description of Project
 The purpose of the project is to create a website to promote better understanding on recently produced and distributed COVID-19 vaccines among the general public. The website will present facts about the 3 most popular COVID-19 vaccines (Pfizer-Biotech, Moderna, AstraZeneca-Oxford) in the current market. The website will include information on how each vaccine works (E.g. How it uses/activates protein (mRNA) strands to defend the body against viral proteins/ How it is administered), effectiveness, benefits, and other additional information.
 
-### Target Platform
+### Target Audience
 The general public (everyone who must be informed or has limited knowledge about vaccines that are available in the current market).
 
 ## Website layout
@@ -38,7 +38,7 @@ Each page will have information on each of the vaccines respectively based on th
 
 ## General Information about website
 ### Disclaimer
-!!!This website is created mainly for educational and non-commercial use only. It is a partial fulfillment for completion of unit SWE20001 - Development Project 1 offered in Swinburne University of Technology, Sarawak Campus. The web-master and author(s) do not represent the business entity. The content of the pages of this website might be out-dated or inaccurate, thus, the author(s) and web-master does not take any responsibility for incorrect information disseminated or cited from this website.!!!
+!!!This website is created mainly for educational and non-commercial use only. It is a partial fulfillment for completion of unit SWE20001 - Development Project 1 offered in Swinburne University of Technology, Sarawak Campus. The web-master and author(s) do not represent the business entity. The content of the pages of this website might be outdated or inaccurate, thus, the author(s) and web-master does not take any responsibility for incorrect information disseminated or cited from this website.!!!
 
 ### Covid-19
 Coronaviruses are a class of respiratory viruses that are spread via animal-to-human, human-to-human, and animal-to-animal contact. The Covid-19 virus strand is suspected to have spread from a bat to an anteater (or vice-versa) which then mutated and of which either mammal's meat was consumed by a human.
