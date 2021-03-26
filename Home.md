@@ -34,6 +34,7 @@ Each of the menu tab titles will be updated accordingly with the names of the cu
 *  Moderna
 *  AstraZeneca-Oxford
 *  Sinovac
+</br>
 Each page will have information on each of the vaccines respectively based on the most recent information.
 
 ## General Information about website
