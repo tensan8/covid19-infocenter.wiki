@@ -2,7 +2,7 @@
 ## Team and Title Details
 __________________________________________________________________________________________________
 ## SWE20001 Development Project 1
-Lab 2 Group 5
+Lab 2 Group 5 </br>
 Team Members
 | Name        | Image           | Student ID         | Role  |
 | ------------- |:-------------:|:-------------:| -----:|
