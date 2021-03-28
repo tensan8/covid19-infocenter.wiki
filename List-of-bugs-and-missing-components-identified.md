@@ -16,22 +16,41 @@ Team Members
 ## Overview of Covid-19 Infocenter website
 __________________________________________________________________________________________________
 ## Project Title: Covid-19 Infocenter website
-### Short D
+### Short Description of Errors identified (HTML)
+1. Title of Homepage should be changed
+2. Team Name (`L2-team09` --> `L2-team05`)
+3. Linking each of the html pages (using hyperlinks)
+4. Adjust the hovering feature (highlighting) of the navigation bar to highlight the correct menu page 
 
-
-### Target Audience
+### General issues to be fixed (HTML and CSS)
+* Edit the code for each of the pages
+* Analyse the CSS code from the `bootstrap.css` file 
+* Identify which components in the `bootstrap.css` file (css style tags - e.g. .id and .class names) are used to style each of the pages.
+* Separate the contents in the navigation-bar, headers, and the footer to another page
+* More pages will be added on as project progresses
 
 
 ## Website layout
-### Home
+### Functionality
+* Use PHP (Hypertext Pre-processing) to call common contents (navigation-bar, headers, and footer) within all pages (Efficient coding practices)
 
-### 
+### HTML code
+`<!DOCTYPE html>
+<html class="theme-cyan cdc-page-type-content cdc-2020" lang="en-us">
 
+<head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+	<meta charset="utf-8">
+    
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="stylesheet" href="home_files/bootstrap.css">
+    <link rel="stylesheet" href="home_files/app.css">
+       
+	<title>Home | COVID-19 Info Center</title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">	
+</head>`
 
-### Menu tabs
-
-</br>
-Each page will have information on each of the vaccines respectively based on the most recent information.
 
 ## General Information about website
 ### Disclaimer
