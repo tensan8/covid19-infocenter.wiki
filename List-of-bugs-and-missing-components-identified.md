@@ -17,25 +17,26 @@ Team Members
 __________________________________________________________________________________________________
 ## Project Title: Covid-19 Infocenter website
 ### Short Description of Errors identified (HTML)
-1. Title of Homepage should be changed
-2. Team Name (`L2-team09` --> `L2-team05`)
-3. Linking each of the html pages (using hyperlinks)
-4. Adjust the hovering feature (highlighting) of the navigation bar to highlight the correct menu page 
+- [] Title of Homepage should be changed
+- [] Team Name (`L2-team09` --> `L2-team05`)
+- [] Linking each of the html pages (using hyperlinks)
+- [] Adjust the hovering feature (highlighting) of the navigation bar to highlight the correct menu page 
 
 ### General issues to be fixed (HTML and CSS)
-* Edit the code for each of the pages
-* Analyse the CSS code from the `bootstrap.css` file 
-* Identify which components in the `bootstrap.css` file (css style tags - e.g. .id and .class names) are used to style each of the pages.
-* Separate the contents in the navigation-bar, headers, and the footer to another page
-* More pages will be added on as project progresses
+- [] Edit the code for each of the pages
+- [] Analyse the CSS code from the `bootstrap.css` file 
+- [] Identify which components in the `bootstrap.css` file (css style tags - e.g. .id and .class names) are used to style each of the pages.
+- [] Separate the contents in the navigation-bar, headers, and the footer to another page
+- [] More pages will be added on as project progresses
 
 
 ## Website layout
 ### Functionality
-* Use PHP (Hypertext Pre-processing) to call common contents (navigation-bar, headers, and footer) within all pages (Efficient coding practices)
+- [] Use PHP (Hypertext Pre-processing) to call common contents (navigation-bar, headers, and footer) within all pages (Efficient coding practices)
 
 ### HTML code
-`<!DOCTYPE html>
+```
+<!DOCTYPE html>
 <html class="theme-cyan cdc-page-type-content cdc-2020" lang="en-us">
 
 <head>
@@ -49,7 +50,10 @@ ________________________________________________________________________________
 	<title>Home | COVID-19 Info Center</title>
     <meta name="description" content="">
     <meta name="keywords" content="">	
-</head>`
+</head>
+```
+* The title tag (line 12) should change according to the page opened by the user
+* Add content to the meta-tag for description and keywords (line 13 and 14)
 
 
 ## General Information about website
