@@ -17,24 +17,27 @@ Team Members
 __________________________________________________________________________________________________
 ## Project Title: Covid-19 Infocenter website
 ### Short Description of Errors identified (HTML)
-[] Title of Homepage should be changed
-[] Team Name (`L2-team09` --> `L2-team05`)
-[] Linking each of the html pages (using hyperlinks)
-[] Adjust the hovering feature (highlighting) of the navigation bar to highlight the correct menu page 
+* [] Title of Homepage should be changed
+* [] Team Name (`L2-team09` --> `L2-team05`)
+* [] Linking each of the html pages (using hyperlinks)
+* [] Adjust the hovering feature (highlighting) of the navigation bar to highlight the correct menu page 
 
 ### General issues to be fixed (HTML and CSS)
-[] Edit the code for each of the pages
-[] Analyse the CSS code from the `bootstrap.css` file 
-[] Identify which components in the `bootstrap.css` file (css style tags - e.g. .id and .class names) are used to style each of the pages.
-[] Separate the contents in the navigation-bar, headers, and the footer to another page
-[] More pages will be added on as project progresses
+* [] Edit the code for each of the pages
+* [] Analyse the CSS code from the `bootstrap.css` file 
+* [] Identify which components in the `bootstrap.css` file (css style tags - e.g. .id and .class names) are used to style each of the pages.
+* [] Separate the contents in the navigation-bar, headers, and the footer to another page
+* [] More pages will be added on as project progresses
+* [] More style tags will be added and removed to/from the bootstrap file and more css files will be created (if necessary)
+* [] Change all bootstrap css style tags in `px` to `em`
 
 
 ## Website layout
 ### Functionality
-[] Use PHP (Hypertext Pre-processing) to call common contents (navigation-bar, headers, and footer) within all pages (Efficient coding practices)
+* [] Use PHP (Hypertext Pre-processing) to call common contents (navigation-bar, headers, and footer) within all pages (Efficient coding practices)
 
 ### HTML code
+### Section 1
 ```
 <!DOCTYPE html>
 <html class="theme-cyan cdc-page-type-content cdc-2020" lang="en-us">
@@ -55,6 +58,7 @@ ________________________________________________________________________________
 * The title tag (line 12) should change according to the page opened by the user
 * Add content to the meta-tag for description and keywords (line 13 and 14)
 
+### Section 2
 ```
 <div class="container-fluid site-title">
     <!-- <div class=""> -->
@@ -67,6 +71,7 @@ ________________________________________________________________________________
 ```
 * Change `L2-team09` to `L2-team05`
 
+### Section 3
 ```
 <div id="cdc-meganav-wrapper">
         
@@ -110,6 +115,7 @@ ________________________________________________________________________________
 * Alesandro mentioned in Slack that the word "active" next to the class name "nav-link" (line 10) is the navigation-bar styling tag that highlights the navigation-bar
 * As the word active is added to all navigation-bars, the remaining 3 menu pages will be linked as they are created.
 
+### Section 4
 ```
 <div class="syndicate">
                         <div class="row ">
@@ -140,7 +146,35 @@ ________________________________________________________________________________
                         </div>
 ```
 * The team has collectively agreed the purpose of the multiple `<div>` tags is for sectioning purposes and for bootstrap-styling
-* The image named "home_files/clipboard.png" doesn't appear for the code at Line 9 - only the one at Line 20 appears. Therefore Line 9 is redundant and will be removed.
+* The image named `"home_files/clipboard.png"` doesn't appear for the code at Line 9 - only the one at Line 20 appears. Therefore Line 9 is redundant and will be removed.
+
+### Section 5
+```
+<div class="row ">
+                            <div class="col-md-12">
+                                <div class="color-bar cyan half">
+                                    <div></div>
+                                    <div></div>
+                                    <div></div>
+                                </div>
+                                <div class="card border-0 rounded-0 mb-3">
+                                    <div class="card-body ">
+                                        <h2 class="card-title h3 mb-3 text-left">Content 2</h2>
+                                        <p>Some content with plain background...</p>
+                                        <p>Some list content...</p>
+                                        
+                                        <ul>
+                                            <li>list item 1</li>
+                                            <li>list item 2</li>
+                                        </ul>
+                                    
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+```
+* The code from Line 10 `<h2 class="card-title h3 mb-3 text-left">Content 2</h2>` contains the bootstrap style tag `h3` instead of `h2`
+
 
 ## General Information about website
 ### Disclaimer
