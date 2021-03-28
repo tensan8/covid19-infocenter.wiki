@@ -17,22 +17,22 @@ Team Members
 __________________________________________________________________________________________________
 ## Project Title: Covid-19 Infocenter website
 ### Short Description of Errors identified (HTML)
-- [] Title of Homepage should be changed
-- [] Team Name (`L2-team09` --> `L2-team05`)
-- [] Linking each of the html pages (using hyperlinks)
-- [] Adjust the hovering feature (highlighting) of the navigation bar to highlight the correct menu page 
+[] Title of Homepage should be changed
+[] Team Name (`L2-team09` --> `L2-team05`)
+[] Linking each of the html pages (using hyperlinks)
+[] Adjust the hovering feature (highlighting) of the navigation bar to highlight the correct menu page 
 
 ### General issues to be fixed (HTML and CSS)
-- [] Edit the code for each of the pages
-- [] Analyse the CSS code from the `bootstrap.css` file 
-- [] Identify which components in the `bootstrap.css` file (css style tags - e.g. .id and .class names) are used to style each of the pages.
-- [] Separate the contents in the navigation-bar, headers, and the footer to another page
-- [] More pages will be added on as project progresses
+[] Edit the code for each of the pages
+[] Analyse the CSS code from the `bootstrap.css` file 
+[] Identify which components in the `bootstrap.css` file (css style tags - e.g. .id and .class names) are used to style each of the pages.
+[] Separate the contents in the navigation-bar, headers, and the footer to another page
+[] More pages will be added on as project progresses
 
 
 ## Website layout
 ### Functionality
-- [] Use PHP (Hypertext Pre-processing) to call common contents (navigation-bar, headers, and footer) within all pages (Efficient coding practices)
+[] Use PHP (Hypertext Pre-processing) to call common contents (navigation-bar, headers, and footer) within all pages (Efficient coding practices)
 
 ### HTML code
 ```
@@ -55,6 +55,92 @@ ________________________________________________________________________________
 * The title tag (line 12) should change according to the page opened by the user
 * Add content to the meta-tag for description and keywords (line 13 and 14)
 
+```
+<div class="container-fluid site-title">
+    <!-- <div class=""> -->
+        <div class="container">
+            <div class="row">
+                <h3>L2-team09</h3>
+            </div>
+        </div>
+    </div>
+```
+* Change `L2-team09` to `L2-team05`
+
+```
+<div id="cdc-meganav-wrapper">
+        
+        <div class="container" id="cdc-meganav-bar">
+            
+            <nav class="navbar navbar-expand-xl yamm">
+            
+                <ul class="nav navbar-nav nav-justified w-100">
+                  
+                    <li class="nav-item" id="menu_home">
+                        <a class="nav-link active" href="home.html">
+                            Home						</a>
+                    </li>
+
+                    <li class="nav-item" id="menu1">
+                        <a class="nav-link" href="page1.html">
+                            Menu 1						</a>
+                    </li>
+
+                    <li class="nav-item" id="menu2">
+                        <a class="nav-link" href="page2.html">
+                            Menu 2						</a>
+                    </li>
+
+                    <li class="nav-item" id="menu3">
+                        <a class="nav-link" href="page3.html">
+                            Menu 3						</a>
+                    </li>
+
+                    <li class="nav-item" id="menu4">
+                        <a class="nav-link" href="page4.html">
+                            Menu 4						</a>
+                    </li>
+
+                </ul>
+            </nav>
+        </div>
+    </div>
+```
+* Navigation-bar highlight issue to be fixed
+* Alesandro mentioned in Slack that the word "active" next to the class name "nav-link" (line 10) is the navigation-bar styling tag that highlights the navigation-bar
+* As the word active is added to all navigation-bars, the remaining 3 menu pages will be linked as they are created.
+
+```
+<div class="syndicate">
+                        <div class="row ">
+                            <div class="col-md-12">
+                                <div class="card border-0 rounded-0 mb-3">
+                                    <div class="card-body bg-primary">
+                                        <div class="row">
+                                            <div class="d-none">
+                                                <div class="text-center">
+                                                    <img src="home_files/clipboard.png" alt="Clipboard with checkmarks" class="card-img-top img-fluid p-0 bg-primary card-img-orig d-none d-md-block rounded-0">
+                                                </div>
+                                            </div>
+                                            <div class="col">
+                                                <h3 class="card-title h3 mb-3 text-left">Main content heading</h3>
+                                                <p>Paragraph 1...</p>
+                                                <p>Paragraph 2...</p>
+                                               
+                                            </div>
+                                            <div class="pl-md-0 col-md-3 d-none d-md-block">
+                                                <div class="text-center">
+                                                    <img src="home_files/clipboard.png" alt="Clipboard with checkmarks" class="card-img-top img-fluid p-0 bg-primary card-img-orig d-none d-md-block rounded-0">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+```
+* The team has collectively agreed the purpose of the multiple `<div>` tags is for sectioning purposes and for bootstrap-styling
+* The image named "home_files/clipboard.png" doesn't appear for the code at Line 9 - only the one at Line 20 appears. Therefore Line 9 is redundant and will be removed.
 
 ## General Information about website
 ### Disclaimer
