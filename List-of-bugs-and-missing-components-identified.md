@@ -17,17 +17,17 @@ Team Members
 __________________________________________________________________________________________________
 ## Project Title: Covid-19 Infocenter website
 ### Short Description of Errors identified (HTML)
-* [] Title of Homepage should be changed
-* [] Team Name (`L2-team09` --> `L2-team05`)
-* [] Linking each of the html pages (using hyperlinks)
-* [] Adjust the hovering feature (highlighting) of the navigation bar to highlight the correct menu page 
+* [X] Title of Homepage should be changed
+* [X] Team Name (`L2-team09` --> `L2-team05`)
+* [X] Linking each of the html pages (using hyperlinks)
+* [X] Adjust the hovering feature (highlighting) of the navigation bar to highlight the correct menu page 
 
 ### General issues to be fixed (HTML and CSS)
-* [] Edit the code for each of the pages
-* [] Analyse the CSS code from the `bootstrap.css` file 
-* [] Identify which components in the `bootstrap.css` file (css style tags - e.g. .id and .class names) are used to style each of the pages.
-* [] Separate the contents in the navigation-bar, headers, and the footer to another page
-* [] More pages will be added on as project progresses
+* [X] Edit the code for each of the pages
+* [X] Analyse the CSS code from the `bootstrap.css` file 
+* [X] Identify which components in the `bootstrap.css` file (css style tags - e.g. .id and .class names) are used to style each of the pages.
+* [X] Separate the contents in the navigation-bar, headers, and the footer to another page
+* [X] More pages will be added on as project progresses
 * [] More style tags will be added and removed to/from the bootstrap file and more css files will be created (if necessary)
 * [] Change all bootstrap css style tags in `px` to `em`
 
